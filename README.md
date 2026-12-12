@@ -43,7 +43,7 @@
 
 <div align="center">
 
-  <a href="https://www.linkedin.com/in/annyeongee/">`LinkedIn`</a>
+  <a href="https://www.linkedin.com/in/annyeongeee/">`LinkedIn`</a>
   <a href="https://annyeongee.pages.dev/welcome">`Web`</a>
   <a href="mailto:annyeong.dev@gmail.com">`Mail`</a>
 
